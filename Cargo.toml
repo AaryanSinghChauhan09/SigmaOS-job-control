@@ -1,18 +1,18 @@
 [package]
-name = "job_control"
+name = "sigmaos-job-control"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: job-control"
-repository = "https://github.com/AaryanSinghChauhan09/job-control"
+description = "POSIX job-control table: foreground/background/stopped jobs, terminal fg pgid, SIGTSTP/SIGTTIN/SIGTTOU/SIGCONT routing"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-job-control"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "job_control_lib"
+name = "sigmaos_job_control_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 

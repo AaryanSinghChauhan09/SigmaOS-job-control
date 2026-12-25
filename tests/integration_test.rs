@@ -1,6 +1,6 @@
 //! Integration tests for job-control.
 
-use job_control_lib::{Component, ComponentLifecycle};
+use sigmaos_job_control_lib::{Component, ComponentLifecycle};
 
 #[test]
 fn component_initialises_and_runs() {

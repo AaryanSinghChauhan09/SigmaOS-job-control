@@ -1,17 +1,17 @@
 [component]
-name = "job-control"
+name = "SigmaOS-job-control"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS job-control component"
+description = "POSIX job-control table: foreground/background/stopped jobs, terminal fg pgid, SIGTSTP/SIGTTIN/SIGTTOU/SIGCONT routing decisions"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["job-table", "job-control-model", "signal-routing"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "20 tests green; CLI e2e verified (demo lifecycle walkthrough)"
+next_milestone = "waitpid status, orphaned-pgrp SIGHUP, terminal modes, change notification"
