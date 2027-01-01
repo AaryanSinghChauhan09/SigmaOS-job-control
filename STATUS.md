@@ -23,3 +23,16 @@ Single mechanism-only module over the fleet `ComponentLifecycle` scaffold; pure 
 ## 4. Honest limits & scope split
 
 Decision layer only — real signal delivery belongs to the shell/terminal runtime. Distinct from published `SigmaOS-shell` (the shell itself); this is the reusable job-table mechanism.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** waitpid status, orphaned-pgrp SIGHUP, terminal modes, change notification
+- **Test evidence:** 20 tests green; CLI e2e verified (demo lifecycle walkthrough)
+- Declared next milestone: waitpid status, orphaned-pgrp SIGHUP, terminal modes, change notification
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
