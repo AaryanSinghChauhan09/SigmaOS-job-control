@@ -1,0 +1,1 @@
+**SigmaOS-job-control** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-job-control) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-job-control/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
