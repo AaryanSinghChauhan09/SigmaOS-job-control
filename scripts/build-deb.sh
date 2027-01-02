@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-job-control"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_job_control" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-job-control" \
         "${STAGE}/usr/bin/sigmaos-job-control"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-job-control/copyright"
