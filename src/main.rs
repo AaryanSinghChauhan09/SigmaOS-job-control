@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! job-control — POSIX job-control table CLI.
 //!
 //! Commands:
