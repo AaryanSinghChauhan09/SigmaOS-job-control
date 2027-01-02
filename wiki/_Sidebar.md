@@ -1,6 +1,7 @@
 ## SigmaOS-job-control
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-job-control — Development Plan
 - [JOB-CONTROL_Wiki](JOB-CONTROL_Wiki.md) — SigmaOS-job-control Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-job-control — Regression Matrix
 - [SIGMAOS-JOB-CONTROL_Wiki](SIGMAOS-JOB-CONTROL_Wiki.md) — SigmaOS-SigmaOS-job-control Component Wiki
